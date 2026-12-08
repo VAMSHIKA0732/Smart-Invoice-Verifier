@@ -254,7 +254,7 @@ I used AI tools as development assistants throughout the project.
 
 I reviewed the implementation and tested the application using sample invoices. AI-generated extraction results are not trusted as final financial decisions; deterministic validation and human review remain essential.
 
-**Total development time:** [Enter your actual total hours spent on the challenge.]
+**Total development time:** 6 hours
 
 ## What I'd do next with more time
 
